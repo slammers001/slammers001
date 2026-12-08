@@ -100,7 +100,7 @@
     </td>
     <td align="center">
       <a href="https://github.com/ilovemybf-alot">
-        <img src="https://avatars.githubusercontent.com/u/257905087?u=ea527ab10e6f72bee55e3e3c38636428a92fc35a&v=4" width="100px;" alt="ilovemybf-alot"/>
+        <img src="https://avatars.githubusercontent.com/u/257905087?u=bdc6171139ed05fb960d77711745ba9a9da09de1&v=4" width="100px;" alt="ilovemybf-alot"/>
       </a>
       <br />
       <a href="https://github.com/ilovemybf-alot">ilovemybf-alot</a>
@@ -166,11 +166,11 @@
       <a href="https://github.com/picklebomber">picklebomber</a>
     </td>
     <td align="center">
-      <a href="https://github.com/TheLimeDev">
-        <img src="https://avatars.githubusercontent.com/u/207921092?u=fd1e1377af212cdc74e2cabd3c47d1ac5df99544&v=4" width="100px;" alt="TheLimeDev"/>
+      <a href="https://github.com/mcoder-dev">
+        <img src="https://avatars.githubusercontent.com/u/207921092?u=fd1e1377af212cdc74e2cabd3c47d1ac5df99544&v=4" width="100px;" alt="mcoder-dev"/>
       </a>
       <br />
-      <a href="https://github.com/TheLimeDev">TheLimeDev</a>
+      <a href="https://github.com/mcoder-dev">mcoder-dev</a>
     </td>
     <td align="center">
       <a href="https://github.com/h0011000">
