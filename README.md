@@ -99,11 +99,11 @@
       <a href="https://github.com/riponhossain12315-pixel">riponhossain12315-pixel</a>
     </td>
     <td align="center">
-      <a href="https://github.com/egoisticego">
-        <img src="https://avatars.githubusercontent.com/u/257905087?u=bdc6171139ed05fb960d77711745ba9a9da09de1&v=4" width="100px;" alt="egoisticego"/>
+      <a href="https://github.com/nice-monster">
+        <img src="https://avatars.githubusercontent.com/u/257905087?u=879863ef452b6603956a947dd941f88e33f962f9&v=4" width="100px;" alt="nice-monster"/>
       </a>
       <br />
-      <a href="https://github.com/egoisticego">egoisticego</a>
+      <a href="https://github.com/nice-monster">nice-monster</a>
     </td>
     <td align="center">
       <a href="https://github.com/ChristianPeritore">
