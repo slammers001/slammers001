@@ -167,7 +167,7 @@
     </td>
     <td align="center">
       <a href="https://github.com/mcoder-dev">
-        <img src="https://avatars.githubusercontent.com/u/207921092?u=fd1e1377af212cdc74e2cabd3c47d1ac5df99544&v=4" width="100px;" alt="mcoder-dev"/>
+        <img src="https://avatars.githubusercontent.com/u/207921092?u=35b361b37bedda61974a239899acaf0a07e0f2c8&v=4" width="100px;" alt="mcoder-dev"/>
       </a>
       <br />
       <a href="https://github.com/mcoder-dev">mcoder-dev</a>
